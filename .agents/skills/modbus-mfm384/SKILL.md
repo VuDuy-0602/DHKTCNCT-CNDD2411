@@ -5,7 +5,7 @@ description: Đặc tả giao tiếp Modbus RTU chỉ đọc với đồng hồ 
 
 # Modbus RTU — Selec MFM384-C-CE (`firmware/main/drivers/mfm384_modbus`)
 
-Skill dành cho thành viên phụ trách **đọc dữ liệu điện năng từ đồng hồ Selec MFM384-C-CE qua RS485**. Đọc kèm `AGENTS.md` và `firmware-esp32s3`.
+Skill dành cho thành viên phụ trách **đọc dữ liệu điện năng từ đồng hồ Selec MFM384-C-CE qua RS485**. Đọc kèm `AGENTS.md`, `firmware-esp32s3` và bộ tài liệu datasheet đã tách nhỏ tại [docs/mfm384/README.md](file:///home/antigravity/VuDuy-0602/FSA-FaultSightAI/docs/mfm384/README.md).
 
 ---
 
