@@ -9,12 +9,13 @@
  * ============================================================================
  */
 #include <Arduino.h>
+#include "led_blink.h"
 
 
 void setup() {
- 
+  led_init();
 }
 
 void loop() {
-  
+  led_update(500);
 }
