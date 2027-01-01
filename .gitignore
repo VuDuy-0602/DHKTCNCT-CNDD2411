@@ -8,5 +8,5 @@ build/
 node_modules/
 secrets.h
 .env
-.agents
+.agents/
 
